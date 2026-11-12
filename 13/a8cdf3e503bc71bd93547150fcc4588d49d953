@@ -1,0 +1,21 @@
+README.rst
+  s_cb723f9afebd72::t_3c2ec6262b8eca 26-28,158-165
+tutork8s/patches/k8s-override
+  s_cb723f9afebd72::t_3c2ec6262b8eca 35-38
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "13a8cdf3e503bc71bd93547150fcc4588d49d953",
+  "prompts": {},
+  "sessions": {
+    "s_cb723f9afebd72": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cb4a-ceac-7e02-b6d3-18b8799c4a6c",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "Andrés González <andres@aulasneo.com>"
+    }
+  }
+}
