@@ -1,0 +1,28 @@
+tutork8s/patches/k8s-override
+  s_7e38fcdf9b4881::t_6840468775ba28 25,120
+  s_7e38fcdf9b4881::t_ca0fafbd26cc5f 8,11-14,81,84-87,103,109,163,166-169
+  s_7e38fcdf9b4881::t_9d5ab260c44064 106-108
+tutork8s/plugin.py
+  s_7e38fcdf9b4881::t_ca0fafbd26cc5f 202-203,211-212,220-221,229-230
+README.rst
+  s_7e38fcdf9b4881::t_1ec1fed8bf979e 111-125,456-459,472-475,488-491,504-507
+CHANGELOG.md
+  s_7e38fcdf9b4881::t_6840468775ba28 3-5,7
+  s_7e38fcdf9b4881::t_5d77bf4c7d78f1 6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "52ac357c7a8dc617d2d349cd418dfc70aa637b8e",
+  "prompts": {},
+  "sessions": {
+    "s_7e38fcdf9b4881": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d524-d991-7be1-bdac-8b956684bfc9",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "Andrés González <andres@aulasneo.com>"
+    }
+  }
+}
