@@ -1,0 +1,21 @@
+tutork8s/patches/k8s-override
+  s_7e38fcdf9b4881::t_a21be108416390 40
+README.rst
+  s_7e38fcdf9b4881::t_a21be108416390 26,117-120,175,181-182
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "4c7b90bfa57ebf685e69fb8daee958a107460bc2",
+  "prompts": {},
+  "sessions": {
+    "s_7e38fcdf9b4881": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d524-d991-7be1-bdac-8b956684bfc9",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "Andrés González <andres@aulasneo.com>"
+    }
+  }
+}
