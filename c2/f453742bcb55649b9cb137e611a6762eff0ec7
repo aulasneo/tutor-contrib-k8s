@@ -1,0 +1,29 @@
+tutork8s/plugin.py
+  s_60ac9e84b502f6::t_6ddd4fe20e5d18 48,369-387
+tests/test_ingress_body_size.py
+  s_60ac9e84b502f6::t_38041fb78f9505 46
+CHANGELOG.md
+  s_60ac9e84b502f6::t_eba472a8cb85ce 3-6
+tutork8s/patches/kustomization-patches
+  s_60ac9e84b502f6::t_7e2e22786f357c 18-29
+README.rst
+  s_60ac9e84b502f6::t_eda258b35800b6 148-153
+tests/test_caddy_keepalive.py
+  s_60ac9e84b502f6::t_39694c7b5987f6 1-44
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c2f453742bcb55649b9cb137e611a6762eff0ec7",
+  "prompts": {},
+  "sessions": {
+    "s_60ac9e84b502f6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f098-b9de-7fe2-b96e-a6611f4825a0",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "Andrés González <andres@aulasneo.com>"
+    }
+  }
+}
