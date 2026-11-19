@@ -1,0 +1,30 @@
+README.rst
+  s_60ac9e84b502f6::t_eda258b35800b6 148-153
+tutork8s/patches/kustomization-patches
+  s_60ac9e84b502f6::t_7e2e22786f357c 18-29
+tests/test_ingress_body_size.py
+  s_60ac9e84b502f6::t_38041fb78f9505 46
+tests/test_caddy_keepalive.py
+  s_60ac9e84b502f6::t_39694c7b5987f6 1-44
+tutork8s/plugin.py
+  s_60ac9e84b502f6::t_6ddd4fe20e5d18 48,370-373,377-380,383-388,392-393
+  s_60ac9e84b502f6::t_eae7f7c9e34f35 369,374-376,381-382,389-391
+CHANGELOG.md
+  s_60ac9e84b502f6::t_eba472a8cb85ce 3-6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f4e3a48c115f7d99bdcde2c6af0dbb35e9a5049d",
+  "prompts": {},
+  "sessions": {
+    "s_60ac9e84b502f6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f098-b9de-7fe2-b96e-a6611f4825a0",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": null
+    }
+  }
+}
