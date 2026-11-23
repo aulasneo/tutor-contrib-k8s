@@ -1,0 +1,43 @@
+tutork8s/patches/k8s-override
+  s_ded469fd7cf89d::t_dd2e3d2a8dadea 250-271
+README.rst
+  s_ded469fd7cf89d::t_8f6275996e44be 95-98,100-104,109,115-117,119-122,126
+  s_60ac9e84b502f6::t_91212d71e61b9a 110
+  s_ded469fd7cf89d::t_a5fd8b9e5ad968 88-92,99,105-107,111-114,118,123-125,127
+  s_60ac9e84b502f6::t_4e1a990496ab0d 93-94,108
+tests/test_otel_instrumentation.py
+  s_60ac9e84b502f6::t_4e1a990496ab0d 33,39-42,44,48,53-54,56,58-87
+  s_ded469fd7cf89d::t_098db8051c5d9f 1-32,34-38,43,45-47,49-52,55,57,88-91
+tutork8s/patches/k8s-deployments
+  s_ded469fd7cf89d::t_9101e4f691db8f 923-924
+tutork8s/plugin.py
+  s_ded469fd7cf89d::t_e749d91dd68eb4 47-48
+  s_60ac9e84b502f6::t_4e1a990496ab0d 50-53
+  s_ded469fd7cf89d::t_9101e4f691db8f 49,54-57
+CHANGELOG.md
+  s_ded469fd7cf89d::t_bf5fbbdda22695 3-6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a7abb305f83dfed5f874bc36d78a5c2678600b78",
+  "prompts": {},
+  "sessions": {
+    "s_60ac9e84b502f6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f098-b9de-7fe2-b96e-a6611f4825a0",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": null
+    },
+    "s_ded469fd7cf89d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1fa13-7d7f-72f2-909c-aa6cbfb5ed74",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "Andrés González <andres@aulasneo.com>"
+    }
+  }
+}
