@@ -1,0 +1,23 @@
+.bumpversion.cfg
+  s_ded469fd7cf89d::t_8793dda9349cd4 5
+CHANGELOG.md
+  s_ded469fd7cf89d::t_38164c9380c829 3
+tutork8s/__about__.py
+  s_ded469fd7cf89d::t_cf1d5dceddad53 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e9f24ac6c311a401ec7b7441c6df7bbbadfa7627",
+  "prompts": {},
+  "sessions": {
+    "s_ded469fd7cf89d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1fa13-7d7f-72f2-909c-aa6cbfb5ed74",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "Andrés González <andres@aulasneo.com>"
+    }
+  }
+}
