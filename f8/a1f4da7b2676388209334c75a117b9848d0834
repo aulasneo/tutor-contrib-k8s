@@ -1,0 +1,19 @@
+CHANGELOG.md
+  s_ded469fd7cf89d::t_d5ddd802e1432a 3-6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f8a1f4da7b2676388209334c75a117b9848d0834",
+  "prompts": {},
+  "sessions": {
+    "s_ded469fd7cf89d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1fa13-7d7f-72f2-909c-aa6cbfb5ed74",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "Andrés González <andres@aulasneo.com>"
+    }
+  }
+}
