@@ -1,0 +1,31 @@
+tutork8s/patches/k8s-deployments
+  s_ded469fd7cf89d::t_9101e4f691db8f 923-924
+tutork8s/patches/k8s-override
+  s_ded469fd7cf89d::t_dd2e3d2a8dadea 250-271
+tests/test_otel_instrumentation.py
+  s_ded469fd7cf89d::t_89eb0f950389fc 63-64
+  s_ded469fd7cf89d::t_046a95da9db259 57-60,65
+  s_ded469fd7cf89d::t_098db8051c5d9f 1-56,61-62,66-71
+README.rst
+  s_ded469fd7cf89d::t_a5fd8b9e5ad968 88-92,99,105-107,109-113,117,122-124,126
+  s_ded469fd7cf89d::t_8f6275996e44be 93-98,100-104,108,114-116,118-121,125
+tutork8s/plugin.py
+  s_ded469fd7cf89d::t_9101e4f691db8f 49,51-54
+  s_ded469fd7cf89d::t_e749d91dd68eb4 47-48,50
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "5c17de1ede6fd38f8c33136291d6e6c1d32fd4b0",
+  "prompts": {},
+  "sessions": {
+    "s_ded469fd7cf89d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1fa13-7d7f-72f2-909c-aa6cbfb5ed74",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Andrés González <andres@aulasneo.com>"
+    }
+  }
+}
