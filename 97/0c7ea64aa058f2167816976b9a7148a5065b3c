@@ -1,0 +1,19 @@
+tests/test_caddy_asset_buffering.py
+  s_7173fa36de10d5::t_1ac51d1e053748 1-165
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "970c7ea64aa058f2167816976b9a7148a5065b3c",
+  "prompts": {},
+  "sessions": {
+    "s_7173fa36de10d5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20d42-f115-7431-80ef-8767d1a28f50",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Andrés González <andres@aulasneo.com>"
+    }
+  }
+}
