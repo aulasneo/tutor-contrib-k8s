@@ -1,0 +1,21 @@
+tests/test_caddy_asset_buffering.py
+  s_7173fa36de10d5::t_1c446c08fa3ded 50,160
+tutork8s/templates/k8s/partials/caddy-asset-proxy
+  s_7173fa36de10d5::t_3d1b90e1b2af53 4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "427c72ffa92e0028500a000caeb3d426eef20e20",
+  "prompts": {},
+  "sessions": {
+    "s_7173fa36de10d5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20d42-f115-7431-80ef-8767d1a28f50",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Andrés González <andres@aulasneo.com>"
+    }
+  }
+}
