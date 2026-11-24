@@ -1,0 +1,25 @@
+tutork8s/patches/k8s-deployments
+  s_5bff83920029da::t_17ff994451328b 33-38,47-52,72,99,103,111,115,120-129,139
+tests/test_caddy_metrics.py
+  s_5bff83920029da::t_9daa8c9f6c0ae3 102-106,124-192
+  s_5bff83920029da::t_90b4d7dcb18940 193
+tutork8s/plugin.py
+  s_5bff83920029da::t_9c3eacc4a4fd29 73-76,78-81
+  s_5bff83920029da::t_17ff994451328b 44-55
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "373697c1893375952fe9a94272b636d5978c26e7",
+  "prompts": {},
+  "sessions": {
+    "s_5bff83920029da": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20de7-9ab7-7451-813b-97037be97e74",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Andrés González <andres@aulasneo.com>"
+    }
+  }
+}
