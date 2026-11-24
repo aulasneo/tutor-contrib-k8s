@@ -1,0 +1,24 @@
+docs/autoscaling-v22.md
+  s_5bff83920029da::t_9c3eacc4a4fd29 8-9,15-17,24-30,59-63,99-103,127,145-157,163,165
+  s_5bff83920029da::t_79e4dd9cf4d889 179-182,260-264
+README.rst
+  s_5bff83920029da::t_d3d3349ced6eaf 16-17,214-247
+CHANGELOG.md
+  s_5bff83920029da::t_b691a9927b0d33 3-7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "37c21c6afb0de6c8979d1334ed03f600b1b865ed",
+  "prompts": {},
+  "sessions": {
+    "s_5bff83920029da": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20de7-9ab7-7451-813b-97037be97e74",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Andrés González <andres@aulasneo.com>"
+    }
+  }
+}
