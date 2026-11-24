@@ -1,0 +1,28 @@
+tutork8s/patches/caddyfile-cms
+  s_7173fa36de10d5::t_50887245d06825 1-4
+tutork8s/patches/caddyfile-lms
+  s_7173fa36de10d5::t_50887245d06825 1-4
+tutork8s/plugin.py
+  s_7173fa36de10d5::t_50887245d06825 61-64,386-388,405,408-409
+  s_7173fa36de10d5::t_8b8f2f71b695e5 2,389-404,406-407,410-415
+  s_7173fa36de10d5::t_0a332d892815ad 416-420,430-431,435
+tutork8s/templates/k8s/partials/caddy-asset-proxy
+  s_7173fa36de10d5::t_50887245d06825 1-2,4-5,8-9
+  s_7173fa36de10d5::t_8b8f2f71b695e5 3,6-7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "92eb6059f4028dd61ea043aef7c9257fab4949d6",
+  "prompts": {},
+  "sessions": {
+    "s_7173fa36de10d5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20d42-f115-7431-80ef-8767d1a28f50",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Andrés González <andres@aulasneo.com>"
+    }
+  }
+}
