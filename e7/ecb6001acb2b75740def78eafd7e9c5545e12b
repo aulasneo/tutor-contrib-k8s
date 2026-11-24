@@ -1,0 +1,25 @@
+README.rst
+  s_7173fa36de10d5::t_d6fc4b0e8ededb 203-258
+.bumpversion.cfg
+  s_7173fa36de10d5::t_b84bc5be2fc3ae 5
+CHANGELOG.md
+  s_7173fa36de10d5::t_720ff441fe6ca5 3-6
+tutork8s/__about__.py
+  s_7173fa36de10d5::t_24c733b2fb4b56 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e7ecb6001acb2b75740def78eafd7e9c5545e12b",
+  "prompts": {},
+  "sessions": {
+    "s_7173fa36de10d5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20d42-f115-7431-80ef-8767d1a28f50",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Andrés González <andres@aulasneo.com>"
+    }
+  }
+}
