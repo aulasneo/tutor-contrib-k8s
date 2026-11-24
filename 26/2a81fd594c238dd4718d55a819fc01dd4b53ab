@@ -1,0 +1,19 @@
+README.rst
+  s_5bff83920029da::t_fc9a14df07df76 237-238,241,243-245
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "262a81fd594c238dd4718d55a819fc01dd4b53ab",
+  "prompts": {},
+  "sessions": {
+    "s_5bff83920029da": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20de7-9ab7-7451-813b-97037be97e74",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Andrés González <andres@aulasneo.com>"
+    }
+  }
+}
