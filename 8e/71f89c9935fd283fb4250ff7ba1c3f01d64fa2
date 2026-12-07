@@ -1,0 +1,25 @@
+tutork8s/plugin.py
+  s_6c5a4152287d46::t_57c8a8939619a6 72,400-418,424,427
+README.rst
+  s_6c5a4152287d46::t_57c8a8939619a6 195-196,200-207
+tutork8s/patches/kustomization-patches
+  s_6c5a4152287d46::t_57c8a8939619a6 18,28
+tests/test_caddy_keepalive.py
+  s_6c5a4152287d46::t_ed51c0e3d6a1e8 34-35,39,41-42,47-60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8e71f89c9935fd283fb4250ff7ba1c3f01d64fa2",
+  "prompts": {},
+  "sessions": {
+    "s_6c5a4152287d46": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22d3b-f5e1-7d91-b4fb-3071a2ef3f09",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Andrés González <andres@aulasneo.com>"
+    }
+  }
+}
