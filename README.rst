@@ -192,13 +192,19 @@ and preserves other annotations, TLS configuration, and routing. Reapply the
 rendered manifests through your normal deployment workflow. Caddy and the
 application retain their own upload limits.
 
-Caddy upstream keepalive
-========================
+Caddy upstream keepalive and retries
+====================================
 
 Caddy retires idle HTTP connections to the LMS and Studio after ten seconds
 by default. Set ``K8S_CADDY_LMS_KEEPALIVE`` to another Caddy duration to
-change this, or to ``0``, ``None``, or an empty value to omit the patch. Worker
-processes do not receive HTTP traffic from Caddy.
+change the idle timeout. Set it to the quoted YAML string ``"off"`` to disable
+upstream keepalives entirely. A value of ``0``, ``None``, or an empty value
+leaves connection reuse at Caddy's default.
+
+Set ``K8S_CADDY_ASSET_RETRIES: true`` to configure one retry with a 50 ms
+interval and a GET/HEAD retry matcher. The matcher applies to all paths
+proxied to LMS and Studio, including asset requests. Retries are disabled by
+default and can be enabled independently of the keepalive setting.
 
 KEDA autoscaling
 ================
