@@ -69,7 +69,7 @@ hooks.Filters.CONFIG_DEFAULTS.add_items(
         ("K8S_OTEL_CMS_WORKER_ENABLE", True),
         ("K8S_CADDY_METRICS_PORT", 9180),
         ("K8S_CADDY_LMS_KEEPALIVE", "10s"),
-        ("K8S_CADDY_ASSET_RETRIES", False),
+        ("K8S_CADDY_ASSET_RETRIES", {}),
         ("K8S_LMS_KEDA_ENABLE", False),
         (
             "K8S_LMS_KEDA_TARGET_INFLIGHT",
@@ -397,7 +397,7 @@ hooks.Filters.IMAGES_PUSH.add_items(
 ########################################
 
 
-def configure_lms_keepalive(caddyfile: str, duration: str, asset_retries: bool = False) -> str:
+def configure_lms_keepalive(caddyfile: str, duration: str, asset_retries: dict = None) -> str:
     """Configure HTTP connection reuse and retries for LMS and CMS."""
     directives = []
     if duration and str(duration).lower() not in ("0", "none"):
@@ -407,11 +407,14 @@ def configure_lms_keepalive(caddyfile: str, duration: str, asset_retries: bool =
             "        }",
         ])
     if asset_retries:
+        retries = asset_retries.get("retries", 1)
+        interval = asset_retries.get("interval", "50ms")
+        methods = asset_retries.get("methods", ["GET", "HEAD"])
         directives.extend([
-            "        lb_retries 1",
-            "        lb_try_interval 50ms",
+            f"        lb_retries {retries}",
+            f"        lb_try_interval {interval}",
             "        lb_retry_match {",
-            "            method GET HEAD",
+            f"            method {' '.join(methods)}",
             "        }",
         ])
     if not directives:

@@ -201,10 +201,13 @@ change the idle timeout. Set it to the quoted YAML string ``"off"`` to disable
 upstream keepalives entirely. A value of ``0``, ``None``, or an empty value
 leaves connection reuse at Caddy's default.
 
-Set ``K8S_CADDY_ASSET_RETRIES: true`` to configure one retry with a 50 ms
-interval and a GET/HEAD retry matcher. The matcher applies to all paths
-proxied to LMS and Studio, including asset requests. Retries are disabled by
-default and can be enabled independently of the keepalive setting.
+Set ``K8S_CADDY_ASSET_RETRIES`` to a mapping to configure retries. For example,
+``{retries: 2, interval: 100ms}`` configures two retries with a 100 ms
+interval. The defaults inside the mapping are one retry, 50 ms, and a GET/HEAD
+retry matcher. Set ``methods`` to a list to change the matcher, for example
+``{retries: 2, interval: 100ms, methods: [GET, HEAD]}``. The matcher applies to
+all paths proxied to LMS and Studio. Retries are disabled by default with an
+empty mapping and can be enabled independently of the keepalive setting.
 
 KEDA autoscaling
 ================

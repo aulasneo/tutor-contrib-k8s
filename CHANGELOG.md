@@ -1,5 +1,9 @@
 # Change log
 
+## Unreleased
+
+- Make Caddy LMS/CMS upstream retry count, interval, and matched HTTP methods configurable with `K8S_CADDY_ASSET_RETRIES`.
+
 ## Version 22.7.0 (2026-11-24)
 
 - LMS/CMS KEDA now uses a 2-minute Prometheus average and raises the default target from 1 to the configured uWSGI process count with a minimum of 4. Before upgrading, configure Prometheus to scrape Caddy endpoints and verify the query URL and namespace label.
