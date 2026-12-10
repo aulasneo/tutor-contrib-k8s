@@ -1,0 +1,23 @@
+tests/test_caddy_keepalive.py
+  s_c4e592a86c4573::t_f9244b8c7a565c 34,64-69
+tutork8s/plugin.py
+  s_c4e592a86c4573::t_f844ffcc6863ae 73
+  s_c4e592a86c4573::t_a1dc7690ec99e1 3,401-405,417-418
+  s_c4e592a86c4573::t_3e208548e58fc7 409-415,422-430,441-443
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "9390b38c3b2efaaf471640267a737a6f229a0620",
+  "prompts": {},
+  "sessions": {
+    "s_c4e592a86c4573": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25102-739d-7653-9431-eb17eb6c8147",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Andrés González <andres@aulasneo.com>"
+    }
+  }
+}
