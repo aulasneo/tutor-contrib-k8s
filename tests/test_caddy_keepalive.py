@@ -31,7 +31,7 @@ import proxy "cms:8000"
         self.assertEqual(defaults["K8S_CADDY_LMS_KEEPALIVE"], "10s")
         defaults.update(LMS_HOST="lms.example.com", CMS_HOST="cms.example.com",
                         K8S_LMS_INGRESS_PROXY_BODY_SIZE="", K8S_CMS_INGRESS_PROXY_BODY_SIZE="")
-        self.assertEqual(defaults["K8S_CADDY_ASSET_RETRIES"], {})
+        self.assertIs(defaults["K8S_CADDY_ASSET_RETRIES"], False)
         for value in ("10s", "off", 0, "0", None, "None", ""):
             with self.subTest(value=value):
                 config = dict(defaults, K8S_CADDY_LMS_KEEPALIVE=value)
@@ -61,3 +61,9 @@ import proxy "cms:8000"
                     self.assertEqual(rendered.count(f"keepalive {value}"), 2)
                 else:
                     self.assertNotIn("transport http", rendered)
+
+                config["K8S_CADDY_ASSET_RETRIES"] = True
+                boolean_patch = yaml.safe_load(template.render(config))[0]["patch"]
+                boolean_rendered = yaml.safe_load(boolean_patch)[0]["value"]
+                self.assertEqual(boolean_rendered.count("lb_retries 1"), 2)
+                self.assertEqual(boolean_rendered.count("lb_try_interval 50ms"), 2)
