@@ -1,6 +1,6 @@
 # Change log
 
-## Unreleased
+## Version 22.8.0 (2026-12-10)
 
 - Make Caddy LMS/CMS upstream retry count, interval, and matched HTTP methods configurable with `K8S_CADDY_ASSET_RETRIES`.
 
