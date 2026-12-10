@@ -1,0 +1,25 @@
+tests/test_caddy_keepalive.py
+  s_c4e592a86c4573::t_3d4193020d4a84 34,48-51,54-55
+tutork8s/plugin.py
+  s_c4e592a86c4573::t_e5addce804b1c8 72,400,410-412,414-415,417
+CHANGELOG.md
+  s_c4e592a86c4573::t_e3ba1305f15e2b 3-6
+README.rst
+  s_c4e592a86c4573::t_c515dbb45057f1 204-210
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "3db157f14bf80165f86885a07923fa72442eac24",
+  "prompts": {},
+  "sessions": {
+    "s_c4e592a86c4573": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25102-739d-7653-9431-eb17eb6c8147",
+        "model": "gpt-6-luna"
+      },
+      "human_author": null
+    }
+  }
+}
