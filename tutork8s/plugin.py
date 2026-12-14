@@ -403,7 +403,7 @@ hooks.Filters.IMAGES_PUSH.add_items(
 
 def validate_eks_pod_identity(role_arn: str, cluster_name: str) -> str:
     """Validate an optional EKS Pod Identity association configuration."""
-    if not role_arn:
+    if role_arn == "":
         return ""
     if not isinstance(role_arn, str) or not re.fullmatch(
         r"arn:(?:aws|aws-us-gov|aws-cn):iam::[0-9]{12}:role/[A-Za-z0-9_+=,.@/-]+",

@@ -23,7 +23,8 @@ class PodIdentityTests(unittest.TestCase):
                                            "serviceAccount": "default", "roleARN": arn})
 
     def test_invalid_configuration(self):
-        for arn, cluster in [("arn:aws:iam::123456789012:user/name", "cluster"),
+        for arn, cluster in [(None, "cluster"), (False, "cluster"),
+                             ("arn:aws:iam::123456789012:user/name", "cluster"),
                              ("arn:aws:iam::123456789012:role/name", "")]:
             with self.subTest(arn=arn, cluster=cluster), self.assertRaises(ValueError):
                 self.associations(K8S_EKS_POD_IDENTITY_ROLE_ARN=arn,
