@@ -24,6 +24,7 @@ class PodIdentityTests(unittest.TestCase):
 
     def test_invalid_configuration(self):
         for arn, cluster in [(None, "cluster"), (False, "cluster"),
+                             ("arn:aws:iam::123456789012:role/team/", "cluster"),
                              ("arn:aws:iam::123456789012:user/name", "cluster"),
                              ("arn:aws:iam::123456789012:role/name", "")]:
             with self.subTest(arn=arn, cluster=cluster), self.assertRaises(ValueError):
