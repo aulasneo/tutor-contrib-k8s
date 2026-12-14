@@ -1,3 +1,17 @@
+{% set eks_role = K8S_EKS_POD_IDENTITY_ROLE_ARN | k8s_validate_eks_pod_identity(K8S_EKS_CLUSTER_NAME) %}
+{% if eks_role %}
+---
+apiVersion: eks.services.k8s.aws/v1alpha1
+kind: PodIdentityAssociation
+metadata:
+  name: tutor-default
+  namespace: {{ K8S_NAMESPACE | tojson }}
+spec:
+  clusterName: {{ K8S_EKS_CLUSTER_NAME | tojson }}
+  namespace: {{ K8S_NAMESPACE | tojson }}
+  serviceAccount: default
+  roleARN: {{ eks_role | tojson }}
+{% endif %}
 # Start of tutor-contrib-k8s patches
 {% set K8S_WEB_KEDA_ENABLED = K8S_LMS_KEDA_ENABLE or K8S_CMS_KEDA_ENABLE or K8S_MFE_KEDA_ENABLE or K8S_CADDY_KEDA_ENABLE %}
 {% set K8S_CADDY_METRICS_URL = "http://caddy-metrics." ~ K8S_NAMESPACE ~ ".svc.cluster.local:" ~ K8S_CADDY_METRICS_PORT ~ "/metrics" %}
