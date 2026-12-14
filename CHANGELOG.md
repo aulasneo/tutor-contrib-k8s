@@ -1,6 +1,6 @@
 # Change log
 
-## Unreleased
+## Version 22.9.0 (2026-12-14)
 
 - Enable AWS pod identity to map the default service account to an IAM role.
 
