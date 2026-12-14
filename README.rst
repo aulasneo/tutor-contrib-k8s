@@ -716,3 +716,25 @@ License
 *******
 
 This software is licensed under the terms of the AGPLv3.
+
+EKS Pod Identity
+****************
+
+Set ``K8S_EKS_POD_IDENTITY_ROLE_ARN`` to an IAM role ARN and
+``K8S_EKS_CLUSTER_NAME`` to the EKS cluster name to create an ACK
+``PodIdentityAssociation`` for the ``default`` service account in
+``K8S_NAMESPACE``. An empty role ARN disables the resource. For example::
+
+    tutor config save --set K8S_EKS_CLUSTER_NAME=my-cluster \
+        --set K8S_EKS_POD_IDENTITY_ROLE_ARN=arn:aws:iam::123456789012:role/my-role
+
+Install the AWS Controllers for Kubernetes (ACK) EKS controller and its CRDs,
+with permissions to manage Pod Identity associations, before applying Tutor's
+manifests. The cluster also needs the EKS Pod Identity agent, and the role must
+trust the ``pods.eks.amazonaws.com`` service principal for ``sts:AssumeRole``
+and ``sts:TagSession``. See the `AWS setup guide <https://docs.aws.amazon.com/eks/latest/userguide/pod-identities.html>`__.
+All pods using this namespace's default service account can receive this role;
+use an appropriately scoped role. Existing associations for the same service
+account must be managed or removed separately before creating this resource.
+Removing the resource can delete its AWS association through ACK. Restart existing
+pods after the association is ready so they receive the identity configuration.

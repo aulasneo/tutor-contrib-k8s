@@ -1,4 +1,5 @@
 import os
+import re
 from glob import glob
 from typing import Any
 
@@ -17,6 +18,8 @@ hooks.Filters.CONFIG_DEFAULTS.add_items(
         # Each new setting is a pair: (setting_name, default_value).
         # Prefix your setting names with 'K8S_'.
         ("K8S_VERSION", __version__),
+        ("K8S_EKS_POD_IDENTITY_ROLE_ARN", ""),
+        ("K8S_EKS_CLUSTER_NAME", ""),
         # Optional annotations for LMS/CMS Ingresses supplied by another plugin.
         ("K8S_LMS_INGRESS_PROXY_BODY_SIZE", "50m"),
         ("K8S_CMS_INGRESS_PROXY_BODY_SIZE", "250m"),
@@ -396,6 +399,27 @@ hooks.Filters.IMAGES_PUSH.add_items(
 # (It is safe & recommended to leave
 #  this section as-is :)
 ########################################
+
+
+def validate_eks_pod_identity(role_arn: str, cluster_name: str) -> str:
+    """Validate an optional EKS Pod Identity association configuration."""
+    if role_arn == "":
+        return ""
+    if not isinstance(role_arn, str) or not re.fullmatch(
+        r"arn:(?:aws|aws-us-gov|aws-cn):iam::[0-9]{12}:role/(?:[A-Za-z0-9_+=,.@-]+/)*[A-Za-z0-9_+=,.@-]{1,64}",
+        role_arn,
+    ):
+        raise ValueError("K8S_EKS_POD_IDENTITY_ROLE_ARN must be an IAM role ARN")
+    if not isinstance(cluster_name, str) or not re.fullmatch(
+        r"[A-Za-z0-9][A-Za-z0-9_-]{0,99}", cluster_name
+    ):
+        raise ValueError("K8S_EKS_CLUSTER_NAME must be a valid EKS cluster name")
+    return role_arn
+
+
+hooks.Filters.ENV_TEMPLATE_FILTERS.add_item(
+    ("k8s_validate_eks_pod_identity", validate_eks_pod_identity)
+)
 
 
 def configure_lms_keepalive(

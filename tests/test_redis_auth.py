@@ -12,7 +12,9 @@ import tutork8s.plugin  # noqa: F401; registers configuration defaults
 
 class RedisAuthenticationTests(unittest.TestCase):
     def test_worker_authentication(self):
-        template = jinja2.Environment(undefined=jinja2.StrictUndefined).from_string(
+        environment = jinja2.Environment(undefined=jinja2.StrictUndefined)
+        environment.filters.update(dict(hooks.Filters.ENV_TEMPLATE_FILTERS.iterate()))
+        template = environment.from_string(
             (
                 Path(__file__).resolve().parents[1] / "tutork8s/patches/k8s-deployments"
             ).read_text(encoding="utf-8")

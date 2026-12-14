@@ -1,5 +1,9 @@
 # Change log
 
+## Unreleased
+
+- Enable AWS pod identity to map the default service account to an IAM role.
+
 ## Version 22.8.0 (2026-12-10)
 
 - Make Caddy LMS/CMS upstream retry count, interval, and matched HTTP methods configurable with `K8S_CADDY_ASSET_RETRIES`.
